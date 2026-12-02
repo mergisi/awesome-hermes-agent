@@ -83,7 +83,7 @@ Community Hermes plugins that extend the base runtime. (We track these but don't
 
 Hermes supports the [Model Context Protocol](https://modelcontextprotocol.io). MCP servers worth knowing:
 
-- _Coming soon — curated list._
+- [Device UI MCP](https://github.com/xiaokillua/device-ui-mcp) lets an agent find native app controls by role and label. Try finding the Save button in its local demo without connecting a device. [Hermes setup (English)](https://github.com/xiaokillua/device-ui-mcp/blob/main/docs/connect.md) · [中文连接教程](https://github.com/xiaokillua/device-ui-mcp/blob/main/docs/connect.zh-CN.md).
 
 ## 📚 Migration Guides
 
