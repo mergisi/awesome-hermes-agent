@@ -77,7 +77,7 @@ Recipes land as we ship them. PRs welcome.
 
 Community Hermes plugins that extend the base runtime. (We track these but don't host them — links go to the maintainers' repos.)
 
-- _Add your plugin here via PR._
+- [Poptin - Email Marketing & Pop Ups](https://github.com/Poptin-LTD/Poptin-MCP/tree/fcf9aa06f72c7c4b3288387803e53c6f32580925/plugins/hermes) — Draft email campaigns, build audience segments, and compare popup and form performance. Requires an eligible Poptin account and native OAuth setup with `trust: untrusted`; does not bundle a local server.
 
 ## 🧩 MCP Servers
 
