@@ -83,7 +83,7 @@ Community Hermes plugins that extend the base runtime. (We track these but don't
 
 Hermes supports the [Model Context Protocol](https://modelcontextprotocol.io). MCP servers worth knowing:
 
-- _Coming soon — curated list._
+- [Sato Agent](https://github.com/satohubai/sato-agent/blob/v0.7.2/docs/mcp.md) - Turns an agent into an onchain agent. Run `npx -y sato-agent@0.7.2 mcp --read-only` and call `chains` to compare swap and x402 support without enabling actions.
 
 ## 📚 Migration Guides
 
